@@ -11,6 +11,8 @@ from .eip import ProtocolError, probe, discover
 from .l5x import summarize
 
 
+import utils.transport
+import utils.session
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog='rslinux', description='Read-only Logix inspection tools')
     subparsers = parser.add_subparsers(dest='command', required=True)
